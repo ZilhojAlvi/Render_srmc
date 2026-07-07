@@ -1,0 +1,32 @@
+[
+  {
+    "paymentId": "pay-4001",
+    "bookingId": "b-3001",
+    "customerId": "u-cust-1",
+    "amount": 28000,
+    "paymentDate": "2024-06-03T09:30:00.000Z",
+    "method": "card",
+    "status": "success",
+    "transactionRef": "TXN-8841223"
+  },
+  {
+    "paymentId": "pay-4002",
+    "bookingId": "b-3003",
+    "customerId": "u-cust-2",
+    "amount": 62000,
+    "paymentDate": "2024-04-12T09:30:00.000Z",
+    "method": "bank_transfer",
+    "status": "success",
+    "transactionRef": "TXN-7723190"
+  },
+  {
+    "paymentId": "pay-4003",
+    "bookingId": "b-3004",
+    "customerId": "u-cust-2",
+    "amount": 150000,
+    "paymentDate": "2024-03-16T09:30:00.000Z",
+    "method": "mobile_wallet",
+    "status": "refunded",
+    "transactionRef": "TXN-5581004"
+  }
+]

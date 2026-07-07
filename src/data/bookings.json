@@ -1,0 +1,53 @@
+[
+  {
+    "bookingId": "b-3001",
+    "propertyId": "p-1003",
+    "customerId": "u-cust-1",
+    "agentId": "u-agent-2",
+    "bookingDate": "2024-06-02T08:00:00.000Z",
+    "moveInDate": "2024-07-01T00:00:00.000Z",
+    "status": "confirmed",
+    "totalAmount": 28000,
+    "notes": "Requested early move-in inspection.",
+    "createdAt": "2024-06-02T08:00:00.000Z",
+    "updatedAt": "2024-06-03T10:00:00.000Z"
+  },
+  {
+    "bookingId": "b-3002",
+    "propertyId": "p-1002",
+    "customerId": "u-cust-1",
+    "agentId": "u-agent-1",
+    "bookingDate": "2024-05-20T08:00:00.000Z",
+    "moveInDate": "2024-08-15T00:00:00.000Z",
+    "status": "pending",
+    "totalAmount": 18500000,
+    "notes": "Awaiting mortgage pre-approval.",
+    "createdAt": "2024-05-20T08:00:00.000Z",
+    "updatedAt": "2024-05-20T08:00:00.000Z"
+  },
+  {
+    "bookingId": "b-3003",
+    "propertyId": "p-1005",
+    "customerId": "u-cust-2",
+    "agentId": "u-agent-2",
+    "bookingDate": "2024-04-11T08:00:00.000Z",
+    "moveInDate": "2024-05-01T00:00:00.000Z",
+    "status": "completed",
+    "totalAmount": 62000,
+    "createdAt": "2024-04-11T08:00:00.000Z",
+    "updatedAt": "2024-05-02T08:00:00.000Z"
+  },
+  {
+    "bookingId": "b-3004",
+    "propertyId": "p-2002",
+    "customerId": "u-cust-2",
+    "agentId": "u-agent-2",
+    "bookingDate": "2024-03-15T08:00:00.000Z",
+    "moveInDate": "2024-04-01T00:00:00.000Z",
+    "status": "cancelled",
+    "totalAmount": 150000,
+    "notes": "Customer changed business location.",
+    "createdAt": "2024-03-15T08:00:00.000Z",
+    "updatedAt": "2024-03-18T08:00:00.000Z"
+  }
+]
